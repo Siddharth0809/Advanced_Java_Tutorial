@@ -1,0 +1,5 @@
+package example.spring.rest.data.jpa.entity;
+
+public class Course {
+
+}

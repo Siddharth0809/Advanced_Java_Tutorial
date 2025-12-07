@@ -1,0 +1,13 @@
+package first;
+
+import org.springframework.context.annotation.ComponentScan;
+import org.springframework.stereotype.Component;
+
+@Component
+@ComponentScan
+public class FirstComponent {
+	
+	public void doManage() {
+		System.out.println("Manageing Fist Component");
+	}
+}

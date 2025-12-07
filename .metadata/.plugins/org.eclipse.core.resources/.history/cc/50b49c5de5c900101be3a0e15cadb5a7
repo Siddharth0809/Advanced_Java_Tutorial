@@ -1,0 +1,9 @@
+package example.spring.rest.data.jpa.service;
+
+public class CourseService {
+
+	public CourseService() {
+		// TODO Auto-generated constructor stub
+	}
+
+}

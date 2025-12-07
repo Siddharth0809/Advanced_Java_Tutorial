@@ -1,0 +1,5 @@
+package example.spring.rest.data.jpa.repo;
+
+public interface CourseRepository {
+
+}

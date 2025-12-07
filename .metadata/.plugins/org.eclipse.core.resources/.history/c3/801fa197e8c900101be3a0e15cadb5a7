@@ -1,0 +1,20 @@
+package example.spring.rest.data.jpa.service;
+
+import java.util.Collection;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import example.spring.rest.data.jpa.entity.Course;
+import example.spring.rest.data.jpa.repo.CourseRepository;
+
+@Service//Marks this class as a service implementation class
+public class CourseService {
+	@Autowired//Injecting courseRepository into courseService
+	private CourseRepository repoObject;
+	
+	public Collection<Course> getAllCourses(){
+		Collection<Course> allCourses = repoObject.findAll();
+		return allCourses;
+	}
+}

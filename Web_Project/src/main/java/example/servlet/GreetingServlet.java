@@ -1,0 +1,41 @@
+package example.servlet;
+
+import jakarta.servlet.ServletException; 
+import jakarta.servlet.annotation.WebServlet;
+import jakarta.servlet.http.HttpServlet;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
+import java.io.IOException;
+import java.io.PrintWriter;
+
+/**
+ * Servlet implementation class GreetingServlet
+ */
+@WebServlet(name = "MyGreetingServlet", urlPatterns = { "/doGreet" })
+public class GreetingServlet extends HttpServlet {
+	private static final long serialVersionUID = 1L;
+	@Override
+	public void init() {
+		System.out.println("Inside init()");
+	}
+	@Override
+	public void destroy() {
+		System.out.println("Inside destroy()");
+	}
+
+	/**
+	 * 
+	 * @see HttpServlet#doGet(HttpServletRequest request, HttpServletResponse response)
+	 */
+	@Override
+	protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+		//when a request is made t the servlet, this doGet() method is invoked 
+		//It provides logic for handling the request
+		System.out.println("Request Recieved.");
+		response.setContentType("text/html");//MIME :-> Multipurpose Internet Mail Extension
+		String responseText = "<center><h1 style = 'color : red'><i>Welcome to Servlet</i></h1></center>" ;
+		PrintWriter out = response.getWriter();//PrintWriter is a Predefined class Declare in java.io
+		out.println(responseText);
+	}
+
+}

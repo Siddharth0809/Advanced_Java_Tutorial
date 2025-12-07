@@ -1,0 +1,5 @@
+package child.copy;
+
+public class SecondChildComponent {
+
+}

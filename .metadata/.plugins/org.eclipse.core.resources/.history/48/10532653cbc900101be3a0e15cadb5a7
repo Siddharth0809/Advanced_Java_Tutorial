@@ -1,0 +1,9 @@
+package rest_impl;
+
+public class Greeting {
+
+	public Greeting() {
+		// TODO Auto-generated constructor stub
+	}
+
+}

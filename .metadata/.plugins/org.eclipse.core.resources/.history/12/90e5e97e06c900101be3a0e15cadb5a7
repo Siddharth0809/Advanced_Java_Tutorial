@@ -1,0 +1,5 @@
+package config.java;
+
+public class SpringConfig {
+
+}

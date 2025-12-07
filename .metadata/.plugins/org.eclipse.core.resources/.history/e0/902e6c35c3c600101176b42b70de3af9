@@ -1,0 +1,9 @@
+package example.entity;
+
+public class Depatment {
+
+	public Depatment() {
+		// TODO Auto-generated constructor stub
+	}
+
+}

@@ -1,0 +1,2 @@
+spring.application.name=Spring_Rest_Data_JPA_Project
+server.port = 7070

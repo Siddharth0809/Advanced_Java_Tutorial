@@ -1,0 +1,13 @@
+package rest_impl;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController//It combines @Controller and @ResponseBody
+public class RestImpl {
+	//This class is meant for exposing REST end points.
+	@GetMapping("/doGreet")
+	public String getGreeting() {
+		return "<h2><i>Welcome To REST</i><h2>";
+	}
+}

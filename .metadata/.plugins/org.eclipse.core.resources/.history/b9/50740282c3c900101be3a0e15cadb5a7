@@ -1,0 +1,3 @@
+spring.application.name=HelloController
+#Changing the Port number to 9080
+server.port=8080

@@ -1,0 +1,18 @@
+package config;
+
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+Object obj = context.getBean("doWelcome");
+		GreetingService gs = (GreetingService)obj;
+		String reply = gs.sayGreeting();
+		System.out.println(reply);
+public class PureAnotationExampleMain {
+
+	public static void main(String[] args) {
+		ApplicationContext context = new AnnotationConfigApplicationContext(SpringAppConfig.class);
+		ManagedComponent manageComp = context.getBean(ManagedComponent.class);
+		manageComp.doManage();
+
+	}
+
+}

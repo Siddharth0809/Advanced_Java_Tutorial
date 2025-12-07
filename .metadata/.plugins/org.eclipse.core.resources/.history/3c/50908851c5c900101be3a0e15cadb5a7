@@ -1,0 +1,4 @@
+
+spring.application.name = HelloContoller
+#Changing the Port number to 9080
+server.port=9080

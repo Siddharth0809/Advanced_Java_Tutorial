@@ -1,0 +1,9 @@
+package example.spring.rest.data.jpa.repo;
+
+public class CourseRepository {
+
+	public CourseRepository() {
+		// TODO Auto-generated constructor stub
+	}
+
+}

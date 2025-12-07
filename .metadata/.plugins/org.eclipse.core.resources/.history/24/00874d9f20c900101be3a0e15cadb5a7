@@ -1,0 +1,53 @@
+package aop;
+
+import org.aspectj.lang.JoinPoint;
+import org.aspectj.lang.annotation.Around;
+import org.aspectj.lang.annotation.Aspect;
+import org.aspectj.lang.annotation.Pointcut;
+import org.springframework.stereotype.Component;
+
+@Component
+//@Aspect//Marks this class as and Aspect Specific class
+public class Audiance {
+	
+	//Defining a PointCut method
+	@Pointcut("execution(* aop.*.perform(..))")
+	private void myPointCut() {}
+	
+	private void takeSeats() {
+		System.out.println("Please Take Seats.[Around]");
+	}
+	
+	private void turnOfMobile() {
+		System.out.println("Please Turn of Mobiles.[Around]");
+	}
+	
+	private void clap() {
+		System.out.println("clap clap clap!!![Around]");
+	}
+	
+	private void demandForRefund() {
+		System.out.println("Please Give me money back.[Around]");
+	}
+	
+	private void leave() {
+		System.out.println("Bye. leaving now![Around]");
+	}
+	@Around("myPoinCut")
+	public void monitorPerformace() {
+		try {
+			takeSeats();
+		turnOfMobile();
+		Joinpoint.proceed();
+		clap();
+		
+		}
+		catch(Throwable e) {
+			demandForRefund();
+		}
+		leave();
+	}
+	
+}
+
+

@@ -1,0 +1,14 @@
+package rest_impl;
+
+import java.time.LocalDate;
+
+public class Greeting {
+	
+	private String message;
+	private LocalDate deliveryDate;
+
+	public Greeting() {
+		// TODO Auto-generated constructor stub
+	}
+	
+}
